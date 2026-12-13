@@ -1,0 +1,15 @@
+date: 2026-11-30
+expected:
+  - {section: 주요 성과, contains: 1차 진동시험 완료}
+  - {section: 주요 성과, contains: 보안 점검}
+  - {section: 주요 성과, contains: 로그인 기능}
+  - {section: 주요 성과, contains: 환경시험 일정 확정}
+  - {section: 마감 임박, contains: 중간평가 발표자료}
+  - {section: 마감 임박, contains: 사용자 시험 참여자}
+  - {section: 마감 임박, contains: 연차평가}
+  - {section: 마감 임박, contains: 납품 확답}
+  - {section: 특이사항, contains: 인수인계}
+  - {section: 확인 필요, contains: 마감일 불일치}
+  - {section: 확인 필요, contains: 출장 정산}
+  - {section: 협조 요청, contains: 보드 동작시험}
+  - {section: 협조 요청, contains: 사용자 시험}

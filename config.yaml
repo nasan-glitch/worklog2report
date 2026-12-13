@@ -1,0 +1,15 @@
+# 모든 이름은 가상입니다.
+team: 사업관리팀
+author: 홍길동
+projects:            # 보고서에 나오는 순서
+  - 드론A
+  - 센서B
+  - 플랫폼C
+  - 공통
+highlight_limit: 5   # 핵심 사항 항목당 최대 줄 수
+columns:             # 칸의 의미를 명시 (금주 = 보고 주, 차주 = 다음 주)
+  weekly: {done: 금주 실적, next: 차주 계획}
+  monthly: {done: 당월 실적, next: 차월 계획}
+replacements:        # 오탈자·표기 통일
+  중빙: 증빙
+  중장: 출장
